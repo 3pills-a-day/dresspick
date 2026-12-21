@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>12/27 촬영 컨셉</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=IBM+Plex+Sans+KR:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#EEF0E6;--surface:#FFFFFF;--surface2:#E3E6D8;--ink:#26301F;--muted:#6B7460;--line:#D3D8C6;--accent:#6E7F4E;--photo:#0F120D;--drop:#B8434E;--on:#FFFFFF;
+  --display:"Hahmlet","Nanum Myeongjo",serif;--ui:"IBM Plex Sans KR","Noto Sans KR",system-ui,sans-serif;
+  --xs:11px;--sm:13px;--md:15px;--lg:18px;--xl:24px;
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;
+  --rsm:6px;--rmd:12px;--pill:999px;--tap:48px;--thumb:120px;--badge:28px;--photoh:62vh;
+}
+@media (prefers-color-scheme: dark){:root{--bg:#1C2118;--surface:#262D21;--surface2:#303829;--ink:#EEF0E6;--muted:#A3AC96;--line:#3C4634;--accent:#A9BB7F;--drop:#E06B75;--on:#10140E}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ui);font-size:var(--md)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding:calc(var(--s2) + env(safe-area-inset-top)) var(--s4) 0}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2)}
+h1{font-family:var(--display);font-weight:700;font-size:var(--lg);margin:0}
+.sync{font-size:var(--xs);color:var(--muted)}
+.tabs{display:flex;gap:var(--s2);padding:var(--s2) 0}
+.tab{height:36px;padding:0 var(--s3);border-radius:var(--pill);background:var(--surface2);color:var(--muted);font-size:var(--sm)}
+.tab.on{background:var(--accent);color:var(--on);font-weight:600}
+.filters{display:flex;gap:var(--s1);overflow-x:auto;scrollbar-width:none;padding:0 0 var(--s2)}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;height:30px;padding:0 var(--s3);border-radius:var(--pill);border:1px solid var(--line);font-size:var(--xs);color:var(--muted)}
+.chip.on{border-color:var(--accent);color:var(--accent);font-weight:600}
+main{padding:var(--s3) var(--s3) var(--s6)}
+.help{font-size:var(--sm);color:var(--muted);line-height:1.6;margin:0 var(--s1) var(--s3)}
+.card{background:var(--surface);border-radius:var(--rmd);overflow:hidden;margin-bottom:var(--s4);border:1px solid var(--line)}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--photo);scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 100%;margin:0;scroll-snap-align:center;position:relative;display:flex;align-items:center;justify-content:center;height:min(var(--photoh),130vw)}
+.strip img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.strip figcaption{position:absolute;left:var(--s2);bottom:var(--s2);font-size:var(--xs);color:#F5F1E8;background:rgba(15,18,13,.6);padding:2px 8px;border-radius:var(--pill)}
+.body{padding:var(--s3) var(--s4) var(--s4)}
+.name{display:flex;align-items:center;gap:var(--s2);margin:0 0 var(--s1)}
+.name h2{font-family:var(--display);font-size:var(--lg);margin:0;font-weight:700}
+.id{font-size:var(--xs);color:var(--muted);font-variant-numeric:tabular-nums}
+.badge{font-size:var(--xs);height:22px;line-height:22px;padding:0 var(--s2);border-radius:var(--pill);background:var(--surface2);color:var(--muted)}
+.note{font-size:var(--sm);color:var(--muted);line-height:1.55;margin:0 0 var(--s3)}
+.shot{display:flex;align-items:center;gap:var(--s2);width:100%;text-align:left;padding:var(--s2);border-radius:var(--rmd);background:var(--surface2);margin-bottom:var(--s2);min-height:var(--tap)}
+.shot .no{font-size:var(--xs);color:var(--muted);width:34px;flex:0 0 auto;text-align:center}
+.mini{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:var(--xs);color:var(--ink);text-align:center}
+.mini img,.mini .ph{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--rsm);background:var(--line)}
+.mini .ph{display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.mini span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.memo{font-size:var(--xs);color:var(--muted);margin:-4px var(--s2) var(--s2)}
+.add{width:100%;min-height:var(--tap);border-radius:var(--rmd);border:1px dashed var(--accent);color:var(--accent);font-weight:600;font-size:var(--sm)}
+.group h3{font-family:var(--display);font-size:var(--md);margin:var(--s4) var(--s1) var(--s2);display:flex;gap:var(--s2);align-items:center}
+.group h3 img{width:36px;height:48px;object-fit:cover;border-radius:var(--rsm)}
+.row{display:flex;gap:var(--s3);align-items:center;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--rmd);padding:var(--s2);margin-bottom:var(--s2)}
+.row img{width:64px;height:64px;object-fit:cover;border-radius:var(--rsm);flex:0 0 auto}
+.row b{display:block;font-size:var(--sm)}
+.row small{display:block;font-size:var(--xs);color:var(--muted);line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--thumb),1fr));gap:var(--s2);margin-bottom:var(--s4)}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:var(--rmd);overflow:hidden;text-align:left}
+.tile img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.tile span{display:block;padding:6px 8px;font-size:var(--xs)}
+.sec{font-family:var(--display);font-size:var(--md);margin:var(--s4) var(--s1) var(--s2)}
+.empty{color:var(--muted);font-size:var(--sm);text-align:center;padding:var(--s6) 0}
+.sheet-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:10;display:none}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:11;background:var(--surface);border-radius:var(--rmd) var(--rmd) 0 0;max-height:90vh;overflow-y:auto;padding:var(--s3) var(--s4) calc(var(--s4) + env(safe-area-inset-bottom));transform:translateY(100%);transition:transform .2s}
+.sheet.open{transform:none}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s2)}
+.sheet-head h2{font-family:var(--display);font-size:var(--lg);margin:0}
+.x{min-width:var(--tap);min-height:var(--tap);font-size:var(--xl);color:var(--muted)}
+.label{font-size:var(--sm);font-weight:600;margin:var(--s3) 0 var(--s2);display:flex;justify-content:space-between}
+.label small{font-weight:400;color:var(--muted)}
+.opts{display:flex;gap:var(--s2);overflow-x:auto;scrollbar-width:none;padding-bottom:var(--s1)}
+.opts::-webkit-scrollbar{display:none}
+.opt{flex:0 0 var(--thumb);border:2px solid transparent;border-radius:var(--rmd);overflow:hidden;background:var(--surface2);position:relative;text-align:left}
+.opt img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.opt .ph{width:100%;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:var(--sm)}
+.opt span{display:block;padding:4px 6px;font-size:var(--xs);line-height:1.3;min-height:34px}
+.opt.on{border-color:var(--accent)}
+.opt.on::after{content:"✓";position:absolute;top:6px;right:6px;width:var(--badge);height:var(--badge);border-radius:50%;background:var(--accent);color:var(--on);display:flex;align-items:center;justify-content:center;font-weight:600}
+.zoom{position:absolute;left:6px;top:6px;width:var(--badge);height:var(--badge);border-radius:50%;background:rgba(15,18,13,.55);color:#F5F1E8;font-size:var(--sm);display:flex;align-items:center;justify-content:center}
+textarea{width:100%;min-height:72px;font:inherit;font-size:var(--sm);border:1px solid var(--line);border-radius:var(--rsm);padding:var(--s2);background:var(--bg);color:var(--ink)}
+.del{margin-top:var(--s4);width:100%;min-height:var(--tap);border-radius:var(--rmd);border:1px solid var(--drop);color:var(--drop);font-size:var(--sm)}
+.viewer{position:fixed;inset:0;z-index:20;background:var(--photo);display:none;flex-direction:column}
+.viewer.open{display:flex}
+.vhead{display:flex;justify-content:space-between;align-items:center;color:#F5F1E8;padding:calc(env(safe-area-inset-top) + var(--s2)) var(--s3) var(--s2);font-size:var(--sm)}
+.vhead .x{color:#F5F1E8}
+.vstrip{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.vstrip::-webkit-scrollbar{display:none}
+.vstrip figure{flex:0 0 100%;margin:0;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;position:relative}
+.vstrip img{max-width:100%;max-height:100%;object-fit:contain}
+.vstrip figcaption{position:absolute;bottom:calc(env(safe-area-inset-bottom) + var(--s3));left:0;right:0;text-align:center;color:#F5F1E8;font-size:var(--xs)}
+.toast{position:fixed;left:50%;bottom:calc(var(--s5) + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:var(--pill);font-size:var(--sm);opacity:0;transition:opacity .2s;z-index:30;pointer-events:none}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>12/27 촬영 컨셉</h1><span class="sync" id="sync">불러오는 중</span></div>
+  <div class="tabs">
+    <button class="tab on" data-tab="spots">스팟</button>
+    <button class="tab" data-tab="shots">고른 샷 <b id="cnt">0</b></button>
+    <button class="tab" data-tab="opts">옷·헤어</button>
+  </div>
+  <div class="filters" id="filters"></div>
+</header>
+<main id="main"></main>
+<div class="sheet-bg" id="sheetbg"></div>
+<div class="sheet" id="sheet"></div>
+<div class="viewer" id="viewer"><div class="vhead"><span id="vtitle"></span><button class="x" id="vclose" aria-label="닫기">×</button></div><div class="vstrip" id="vstrip"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const D = {"items": {"D1": {"kind": "드레스", "name": "풍성 꽃드레스", "floor": "", "note": "", "photos": [{"big": "img/D1-1.jpg", "thumb": "t/D1-1.jpg", "from": ""}]}, "D2": {"kind": "드레스", "name": "실크 드레스", "floor": "", "note": "", "photos": [{"big": "img/D2-1.jpg", "thumb": "t/D2-1.jpg", "from": ""}]}, "D3": {"kind": "드레스", "name": "샤 드레스", "floor": "", "note": "", "photos": [{"big": "img/D3-1.jpg", "thumb": "t/D3-1.jpg", "from": ""}]}, "D4": {"kind": "드레스", "name": "블랙 드레스", "floor": "", "note": "", "photos": [{"big": "img/D4-1.jpg", "thumb": "t/D4-1.jpg", "from": ""}]}, "M1": {"kind": "예복", "name": "맞춤 네이비", "floor": "", "note": "", "photos": [{"big": "img/M1-1.jpg", "thumb": "t/M1-1.jpg", "from": ""}]}, "M2": {"kind": "예복", "name": "화이트+화이트", "floor": "", "note": "", "photos": [{"big": "img/M2-1.jpg", "thumb": "t/M2-1.jpg", "from": ""}]}, "M3": {"kind": "예복", "name": "화이트+블랙", "floor": "", "note": "", "photos": [{"big": "img/M3-1.jpg", "thumb": "t/M3-1.jpg", "from": ""}]}, "M4": {"kind": "예복", "name": "벨벳 수트·베스트 벨벳", "floor": "", "note": "", "photos": [{"big": "img/M4-1.jpg", "thumb": "t/M4-1.jpg", "from": ""}, {"big": "img/M4-2.jpg", "thumb": "t/M4-2.jpg", "from": ""}]}, "M5": {"kind": "예복", "name": "베스트만", "floor": "", "note": "", "photos": [{"big": "img/M5-1.jpg", "thumb": "t/M5-1.jpg", "from": ""}]}, "H1": {"kind": "헤어", "name": "롱 웨이브 다운", "floor": "", "note": "", "photos": [{"big": "img/H1-1.jpg", "thumb": "t/H1-1.jpg", "from": ""}, {"big": "img/H1-2.jpg", "thumb": "t/H1-2.jpg", "from": ""}]}, "H2": {"kind": "헤어", "name": "화관 반묶음 웨이브", "floor": "", "note": "", "photos": [{"big": "img/H2-1.jpg", "thumb": "t/H2-1.jpg", "from": ""}, {"big": "img/H2-2.jpg", "thumb": "t/H2-2.jpg", "from": ""}]}, "H3": {"kind": "헤어", "name": "로우 포니테일", "floor": "", "note": "", "photos": [{"big": "img/H3-1.jpg", "thumb": "t/H3-1.jpg", "from": ""}, {"big": "img/H3-2.jpg", "thumb": "t/H3-2.jpg", "from": ""}]}, "H4": {"kind": "헤어", "name": "로우번", "floor": "", "note": "", "photos": [{"big": "img/H4-1.jpg", "thumb": "t/H4-1.jpg", "from": ""}, {"big": "img/H4-2.jpg", "thumb": "t/H4-2.jpg", "from": ""}]}, "H5": {"kind": "헤어", "name": "메시 업번", "floor": "", "note": "", "photos": [{"big": "img/H5-1.jpg", "thumb": "t/H5-1.jpg", "from": ""}, {"big": "img/H5-2.jpg", "thumb": "t/H5-2.jpg", "from": ""}]}, "H6": {"kind": "헤어", "name": "스트레이트 다운", "floor": "", "note": "", "photos": [{"big": "img/H6-1.jpg", "thumb": "t/H6-1.jpg", "from": ""}]}, "S01": {"kind": "스팟", "name": "아치 룸", "floor": "4F", "note": "흰 아치 + 샹들리에 + 양문. 문 닫고 정면, 문 열고 걸어 들어오기, 꽃잎·컨페티.", "photos": [{"big": "img/S01-1.jpg", "thumb": "t/S01-1.jpg", "from": "공식 샘플"}, {"big": "img/S01-2.jpg", "thumb": "t/S01-2.jpg", "from": "공식 샘플"}, {"big": "img/S01-3.jpg", "thumb": "t/S01-3.jpg", "from": "공식 샘플"}, {"big": "img/S01-4.jpg", "thumb": "t/S01-4.jpg", "from": "공식 샘플"}, {"big": "img/S01-5.jpg", "thumb": "t/S01-5.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S01-6.jpg", "thumb": "t/S01-6.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S01-7.jpg", "thumb": "t/S01-7.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S01-8.jpg", "thumb": "t/S01-8.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S01-9.jpg", "thumb": "t/S01-9.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S02": {"kind": "스팟", "name": "클래식 룸 (창가·패널 문)", "floor": "4F", "note": "프렌치 창·패널 문·벽등·의자 둘이 한 방. 창가 실루엣, 문 기대기, 의자 커플, 꽃 건네기.", "photos": [{"big": "img/S02-1.jpg", "thumb": "t/S02-1.jpg", "from": "공식 샘플"}, {"big": "img/S02-2.jpg", "thumb": "t/S02-2.jpg", "from": "공식 샘플"}, {"big": "img/S02-3.jpg", "thumb": "t/S02-3.jpg", "from": "공식 샘플"}, {"big": "img/S02-4.jpg", "thumb": "t/S02-4.jpg", "from": "공식 샘플"}, {"big": "img/S02-5.jpg", "thumb": "t/S02-5.jpg", "from": "공식 샘플"}, {"big": "img/S02-6.jpg", "thumb": "t/S02-6.jpg", "from": "공식 샘플"}, {"big": "img/S02-7.jpg", "thumb": "t/S02-7.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S02-8.jpg", "thumb": "t/S02-8.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S02-9.jpg", "thumb": "t/S02-9.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S02-10.jpg", "thumb": "t/S02-10.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S02-11.jpg", "thumb": "t/S02-11.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S03": {"kind": "스팟", "name": "라운지 소파", "floor": "4F", "note": "원목 소파 거실. 작가가 첫 장소로 자주 고른다(앉아서 긴장 풀기).", "photos": [{"big": "img/S03-1.jpg", "thumb": "t/S03-1.jpg", "from": "공식 샘플"}, {"big": "img/S03-2.jpg", "thumb": "t/S03-2.jpg", "from": "공식 샘플"}, {"big": "img/S03-3.jpg", "thumb": "t/S03-3.jpg", "from": "공식 샘플"}, {"big": "img/S03-4.jpg", "thumb": "t/S03-4.jpg", "from": "공식 샘플"}, {"big": "img/S03-5.jpg", "thumb": "t/S03-5.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S03-6.jpg", "thumb": "t/S03-6.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S03-7.jpg", "thumb": "t/S03-7.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S04": {"kind": "스팟", "name": "벽등 복도 & 거울", "floor": "4F", "note": "소파 뒤 계단 위 복도. 둥근 벽등·액자, 검은 거울 속 커플.", "photos": [{"big": "img/S04-1.jpg", "thumb": "t/S04-1.jpg", "from": "공식 샘플"}, {"big": "img/S04-2.jpg", "thumb": "t/S04-2.jpg", "from": "공식 샘플"}, {"big": "img/S04-3.jpg", "thumb": "t/S04-3.jpg", "from": "공식 샘플"}, {"big": "img/S04-4.jpg", "thumb": "t/S04-4.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S04-5.jpg", "thumb": "t/S04-5.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S04-6.jpg", "thumb": "t/S04-6.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S05": {"kind": "스팟", "name": "갤러리 벽", "floor": "4F", "note": "흰 벽 + 블랙 액자 + 짙은 문. 영화 포스터 느낌.", "photos": [{"big": "img/S05-1.jpg", "thumb": "t/S05-1.jpg", "from": "공식 샘플"}, {"big": "img/S05-2.jpg", "thumb": "t/S05-2.jpg", "from": "공식 샘플"}, {"big": "img/S05-3.jpg", "thumb": "t/S05-3.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S05-4.jpg", "thumb": "t/S05-4.jpg", "from": "후기(올린 캡처)"}]}, "S06": {"kind": "스팟", "name": "원목 패널 벽", "floor": "4F", "note": "밝은 원목 결 벽, 따뜻한 톤.", "photos": [{"big": "img/S06-1.jpg", "thumb": "t/S06-1.jpg", "from": "공식 샘플"}, {"big": "img/S06-2.jpg", "thumb": "t/S06-2.jpg", "from": "공식 샘플"}, {"big": "img/S06-3.jpg", "thumb": "t/S06-3.jpg", "from": "공식 샘플"}]}, "S07": {"kind": "스팟", "name": "정원 소파", "floor": "정원", "note": "흰 소파 + 꽃 + 측백나무. 신부가 소파에 엎드린 독사진이 대표 컷.", "photos": [{"big": "img/S07-1.jpg", "thumb": "t/S07-1.jpg", "from": "공식 샘플"}, {"big": "img/S07-2.jpg", "thumb": "t/S07-2.jpg", "from": "공식 샘플"}, {"big": "img/S07-3.jpg", "thumb": "t/S07-3.jpg", "from": "공식 샘플"}, {"big": "img/S07-4.jpg", "thumb": "t/S07-4.jpg", "from": "공식 샘플"}, {"big": "img/S07-5.jpg", "thumb": "t/S07-5.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S07-6.jpg", "thumb": "t/S07-6.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S07-7.jpg", "thumb": "t/S07-7.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S07-8.jpg", "thumb": "t/S07-8.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S07-9.jpg", "thumb": "t/S07-9.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S08": {"kind": "스팟", "name": "정원 만찬 테이블", "floor": "정원", "note": "원형 테이블 + 꽃·초·컵. 소파를 치우고 테이블로 바꿔 찍는다.", "photos": [{"big": "img/S08-1.jpg", "thumb": "t/S08-1.jpg", "from": "공식 샘플"}, {"big": "img/S08-2.jpg", "thumb": "t/S08-2.jpg", "from": "공식 샘플"}, {"big": "img/S08-3.jpg", "thumb": "t/S08-3.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S08-4.jpg", "thumb": "t/S08-4.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S08-5.jpg", "thumb": "t/S08-5.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S08-6.jpg", "thumb": "t/S08-6.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S09": {"kind": "스팟", "name": "가든 산책로", "floor": "정원", "note": "측백나무 사이 걷기, 베일 날리기.", "photos": [{"big": "img/S09-1.jpg", "thumb": "t/S09-1.jpg", "from": "공식 샘플"}, {"big": "img/S09-2.jpg", "thumb": "t/S09-2.jpg", "from": "공식 샘플"}, {"big": "img/S09-3.jpg", "thumb": "t/S09-3.jpg", "from": "공식 샘플"}]}, "S10": {"kind": "스팟", "name": "3단 계단 & 컨페티", "floor": "4F", "note": "흰 난간 3단 계단. 앉으면 드레스가 예쁘게 퍼진다. 컨페티 메인컷, 뒤 벽에 꽃 그림자.", "photos": [{"big": "img/S10-1.jpg", "thumb": "t/S10-1.jpg", "from": "공식 샘플"}, {"big": "img/S10-2.jpg", "thumb": "t/S10-2.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S10-3.jpg", "thumb": "t/S10-3.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S10-4.jpg", "thumb": "t/S10-4.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S10-5.jpg", "thumb": "t/S10-5.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S10-6.jpg", "thumb": "t/S10-6.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S10-7.jpg", "thumb": "t/S10-7.jpg", "from": "공식 샘플"}]}, "S11": {"kind": "스팟", "name": "화이트 커튼 룸", "floor": "5F", "note": "흰 커튼 벽 자연광, 꽃잎.", "photos": [{"big": "img/S11-1.jpg", "thumb": "t/S11-1.jpg", "from": "공식 샘플"}, {"big": "img/S11-2.jpg", "thumb": "t/S11-2.jpg", "from": "공식 샘플"}, {"big": "img/S11-3.jpg", "thumb": "t/S11-3.jpg", "from": "공식 샘플"}, {"big": "img/S11-4.jpg", "thumb": "t/S11-4.jpg", "from": "공식 샘플"}, {"big": "img/S11-5.jpg", "thumb": "t/S11-5.jpg", "from": "공식 샘플"}, {"big": "img/S11-6.jpg", "thumb": "t/S11-6.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S12": {"kind": "스팟", "name": "화이트 월", "floor": "5F", "note": "미닫이문을 닫아 만든 흰 벽 + 커튼·의자. 정석 베일 컷.", "photos": [{"big": "img/S12-1.jpg", "thumb": "t/S12-1.jpg", "from": "공식 샘플"}, {"big": "img/S12-2.jpg", "thumb": "t/S12-2.jpg", "from": "공식 샘플"}, {"big": "img/S12-3.jpg", "thumb": "t/S12-3.jpg", "from": "공식 샘플"}, {"big": "img/S12-4.jpg", "thumb": "t/S12-4.jpg", "from": "공식 샘플"}, {"big": "img/S12-5.jpg", "thumb": "t/S12-5.jpg", "from": "공식 샘플"}, {"big": "img/S12-6.jpg", "thumb": "t/S12-6.jpg", "from": "공식 샘플"}, {"big": "img/S12-7.jpg", "thumb": "t/S12-7.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S12-8.jpg", "thumb": "t/S12-8.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S12-9.jpg", "thumb": "t/S12-9.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S12-10.jpg", "thumb": "t/S12-10.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S13": {"kind": "스팟", "name": "핑크 플라워 창", "floor": "5F", "note": "핑크 꽃 장식 창가.", "photos": [{"big": "img/S13-1.jpg", "thumb": "t/S13-1.jpg", "from": "공식 샘플"}, {"big": "img/S13-2.jpg", "thumb": "t/S13-2.jpg", "from": "공식 샘플"}, {"big": "img/S13-3.jpg", "thumb": "t/S13-3.jpg", "from": "공식 샘플"}, {"big": "img/S13-4.jpg", "thumb": "t/S13-4.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S14": {"kind": "스팟", "name": "코지하우스 침실", "floor": "5F", "note": "침대·소파·전신거울. 캐주얼, 케이크·반지 자랑·거울샷.", "photos": [{"big": "img/S14-1.jpg", "thumb": "t/S14-1.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S14-2.jpg", "thumb": "t/S14-2.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S14-3.jpg", "thumb": "t/S14-3.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S14-4.jpg", "thumb": "t/S14-4.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S14-5.jpg", "thumb": "t/S14-5.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S15": {"kind": "스팟", "name": "루프탑 발코니", "floor": "야외", "note": "도시 하늘·유리 난간. 노을 역광, 부케 들어 올리기.", "photos": [{"big": "img/S15-1.jpg", "thumb": "t/S15-1.jpg", "from": "공식 샘플"}, {"big": "img/S15-2.jpg", "thumb": "t/S15-2.jpg", "from": "공식 샘플"}, {"big": "img/S15-3.jpg", "thumb": "t/S15-3.jpg", "from": "공식 샘플"}, {"big": "img/S15-4.jpg", "thumb": "t/S15-4.jpg", "from": "공식 샘플"}, {"big": "img/S15-5.jpg", "thumb": "t/S15-5.jpg", "from": "공식 샘플"}, {"big": "img/S15-6.jpg", "thumb": "t/S15-6.jpg", "from": "후기(올린 캡처)"}]}, "S16": {"kind": "스팟", "name": "야간 캔들 만찬", "floor": "야간", "note": "테이블과 촛불을 새로 깐 밤 분위기. 샴페인잔.", "photos": [{"big": "img/S16-1.jpg", "thumb": "t/S16-1.jpg", "from": "공식 샘플"}, {"big": "img/S16-2.jpg", "thumb": "t/S16-2.jpg", "from": "공식 샘플"}, {"big": "img/S16-3.jpg", "thumb": "t/S16-3.jpg", "from": "공식 샘플"}, {"big": "img/S16-4.jpg", "thumb": "t/S16-4.jpg", "from": "공식 샘플"}, {"big": "img/S16-5.jpg", "thumb": "t/S16-5.jpg", "from": "공식 샘플"}, {"big": "img/S16-6.jpg", "thumb": "t/S16-6.jpg", "from": "공식 샘플"}, {"big": "img/S16-7.jpg", "thumb": "t/S16-7.jpg", "from": "후기(서울 야간)"}, {"big": "img/S16-8.jpg", "thumb": "t/S16-8.jpg", "from": "후기(서울 야간)"}, {"big": "img/S16-9.jpg", "thumb": "t/S16-9.jpg", "from": "후기(인천점, 배경 같음)"}, {"big": "img/S16-10.jpg", "thumb": "t/S16-10.jpg", "from": "후기(인천점, 배경 같음)"}]}, "S17": {"kind": "스팟", "name": "야간 테라스", "floor": "야간", "note": "외벽 벽등 테라스, 밤하늘.", "photos": [{"big": "img/S17-1.jpg", "thumb": "t/S17-1.jpg", "from": "공식 샘플"}, {"big": "img/S17-2.jpg", "thumb": "t/S17-2.jpg", "from": "공식 샘플"}, {"big": "img/S17-3.jpg", "thumb": "t/S17-3.jpg", "from": "후기(서울 야간)"}, {"big": "img/S17-4.jpg", "thumb": "t/S17-4.jpg", "from": "후기(서울 야간)"}, {"big": "img/S17-5.jpg", "thumb": "t/S17-5.jpg", "from": "공식 샘플"}]}, "S18": {"kind": "스팟", "name": "복도 끝 창", "floor": "미확인", "note": "어두운 복도 끝 그리너리 창. 따로 요청해야 찍어 준다.", "photos": [{"big": "img/S18-1.jpg", "thumb": "t/S18-1.jpg", "from": "후기(올린 캡처)"}, {"big": "img/S18-2.jpg", "thumb": "t/S18-2.jpg", "from": "공식 샘플"}]}, "P": {"kind": "소품", "name": "스튜디오 비치 소품·부케·구두", "floor": "", "note": "", "photos": [{"big": "img/P-1.jpg", "thumb": "t/P-1.jpg", "from": "후기(소품)"}, {"big": "img/P-2.jpg", "thumb": "t/P-2.jpg", "from": "후기(소품)"}, {"big": "img/P-3.jpg", "thumb": "t/P-3.jpg", "from": "후기(소품)"}, {"big": "img/P-4.jpg", "thumb": "t/P-4.jpg", "from": "후기(소품)"}, {"big": "img/P-5.jpg", "thumb": "t/P-5.jpg", "from": "후기(소품)"}, {"big": "img/P-6.jpg", "thumb": "t/P-6.jpg", "from": "후기(소품)"}]}}, "db": "https://dresspick-default-rtdb.asia-southeast1.firebasedatabase.app/dress/촬영컨셉"};
+const I = D.items;
+const URL_BASE = encodeURI(D.db) + '/shots';
+const KINDS = [['dress','드레스','D'],['hair','헤어','H'],['groom','예복','M']];
+const FLOORS = ['전체','4F','정원','5F','야외','야간','미확인'];
+const ids = p => Object.keys(I).filter(k => k.startsWith(p) && /^[A-Z]\d/.test(k)).sort();
+const spots = ids('S'), opt = {dress: ids('D'), hair: ids('H'), groom: ids('M')};
+let shots = {}, tab = 'spots', floor = '전체', editing = null, lastPull = 0;
+const pending = new Set();
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const thumb = k => I[k]?.photos[0]?.thumb;
+
+function toast(t){ const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 1600); }
+function setSync(t){ $('#sync').textContent = t; }
+
+async function pull(){
+  try{
+    const r = await fetch(URL_BASE + '.json', {cache:'no-store'});
+    if(!r.ok) throw new Error(r.status);
+    const remote = await r.json() || {};
+    for(const id of pending) if(shots[id]) remote[id] = shots[id]; else delete remote[id];
+    const changed = JSON.stringify(remote) !== JSON.stringify(shots);
+    shots = remote; lastPull = Date.now();
+    setSync('저장됨 · 함께 보는 중');
+    if(changed) render();
+  }catch(e){ setSync('연결 안 됨 — 다시 시도 중'); }
+}
+async function write(id){
+  pending.add(id); setSync('저장 중');
+  try{
+    const body = shots[id] ? JSON.stringify(shots[id]) : 'null';
+    const r = await fetch(`${URL_BASE}/${id}.json`, {method: shots[id] ? 'PUT' : 'DELETE', body: shots[id] ? body : undefined});
+    if(!r.ok) throw new Error(r.status);
+    pending.delete(id); setSync('저장됨 · 함께 보는 중');
+  }catch(e){ setSync('저장 실패 — 다시 시도 중'); setTimeout(() => write(id), 4000); }
+}
+
+function shotsOf(spot){ return Object.entries(shots).filter(([,s]) => s.spot === spot).sort((a,b) => a[1].t - b[1].t); }
+function mini(k, kindName){
+  return k && I[k] ? `<div class="mini"><img src="${thumb(k)}" alt=""><span>${esc(I[k].name)}</span></div>` : `<div class="mini"><div class="ph">미정</div><span>${kindName}</span></div>`;
+}
+function shotRow(id, s, n){
+  return `<button class="shot" data-edit="${id}"><span class="no">샷 ${n}</span>${KINDS.map(([k,nm]) => mini(s[k], nm)).join('')}</button>${s.memo ? `<div class="memo">메모: ${esc(s.memo)}</div>` : ''}`;
+}
+function strip(k){
+  const ps = I[k].photos;
+  return `<div class="strip" data-view="${k}">${ps.map((p,i) => `<figure><img loading="lazy" src="${p.big}" alt=""><figcaption>${esc(p.from)} · ${i+1}/${ps.length}</figcaption></figure>`).join('')}</div>`;
+}
+
+function renderSpots(){
+  const list = spots.filter(k => floor === '전체' || I[k].floor === floor);
+  return `<p class="help">스팟 사진은 옆으로 넘겨 보세요. 찍고 싶은 스팟에서 <b>샷 추가</b>를 누르고 드레스·헤어·예복을 고르면 둘의 폰에 같이 저장됩니다. 한 스팟에 샷을 여러 개 만들어도 됩니다.</p>` +
+  list.map(k => { const ss = shotsOf(k); return `<article class="card">${strip(k)}<div class="body">
+    <div class="name"><span class="id">${k}</span><h2>${esc(I[k].name)}</h2><span class="badge">${esc(I[k].floor)}</span></div>
+    <p class="note">${esc(I[k].note)}</p>
+    ${ss.map(([id,s],i) => shotRow(id,s,i+1)).join('')}
+    <button class="add" data-add="${k}">+ 샷 추가</button></div></article>`; }).join('');
+}
+function renderShots(){
+  const all = Object.entries(shots);
+  if(!all.length) return `<p class="empty">아직 고른 샷이 없어요. 스팟 탭에서 샷을 추가하세요.</p>`;
+  const groups = [...opt.dress, ''];
+  return `<p class="help">드레스별로 모았어요. 누르면 고칠 수 있어요.</p>` + groups.map(d => {
+    const rows = all.filter(([,s]) => (s.dress || '') === d).sort((a,b) => spots.indexOf(a[1].spot) - spots.indexOf(b[1].spot) || a[1].t - b[1].t);
+    if(!rows.length) return '';
+    return `<section class="group"><h3>${d ? `<img src="${thumb(d)}" alt="">${esc(I[d].name)}` : '드레스 미정'} <span class="id">${rows.length}샷</span></h3>` +
+      rows.map(([id,s]) => `<button class="row" data-edit="${id}"><img src="${thumb(s.spot)}" alt=""><div><b>${esc(I[s.spot]?.name)}</b>
+      <small>헤어 ${esc(I[s.hair]?.name || '미정')} · 예복 ${esc(I[s.groom]?.name || '미정')}</small>${s.memo ? `<small>메모: ${esc(s.memo)}</small>` : ''}</div></button>`).join('') + `</section>`;
+  }).join('');
+}
+function renderOpts(){
+  const sec = (title, keys) => `<h2 class="sec">${title}</h2><div class="grid">${keys.map(k => `<button class="tile" data-view="${k}"><img src="${thumb(k)}" alt=""><span>${k} ${esc(I[k].name)}${I[k].photos.length > 1 ? ` · ${I[k].photos.length}장` : ''}</span></button>`).join('')}</div>`;
+  return sec('드레스', opt.dress) + sec('예복', opt.groom) + sec('헤어', opt.hair) + (I.P ? sec('스튜디오에 있는 소품·부케·구두', ['P']) : '');
+}
+function render(){
+  $('#cnt').textContent = Object.keys(shots).length;
+  $('#filters').style.display = tab === 'spots' ? 'flex' : 'none';
+  const html = tab === 'spots' ? renderSpots() : tab === 'shots' ? renderShots() : renderOpts();
+  const keep = window.scrollY, strips = [...document.querySelectorAll('.strip')].map(s => s.scrollLeft);
+  $('#main').innerHTML = html;
+  document.querySelectorAll('.strip').forEach((s,i) => { if(strips[i]) s.scrollLeft = strips[i]; });
+  window.scrollTo(0, keep);
+  if(editing) renderSheet();
+}
+
+function renderSheet(){
+  const s = shots[editing];
+  if(!s){ closeSheet(); return; }
+  const n = shotsOf(s.spot).findIndex(([id]) => id === editing) + 1;
+  $('#sheet').innerHTML = `<div class="sheet-head"><h2>${esc(I[s.spot].name)} · 샷 ${n}</h2><button class="x" id="sclose" aria-label="닫기">×</button></div>` +
+    KINDS.map(([k,nm]) => `<div class="label">${nm}<small>${esc(I[s[k]]?.name || '미정')}</small></div><div class="opts">` +
+      `<button class="opt${!s[k] ? ' on' : ''}" data-pick="${k}" data-val=""><div class="ph">미정</div><span>아직 안 정함</span></button>` +
+      opt[k].map(o => `<button class="opt${s[k] === o ? ' on' : ''}" data-pick="${k}" data-val="${o}"><img src="${thumb(o)}" alt=""><span>${esc(I[o].name)}</span><i class="zoom" data-view="${o}">⤢</i></button>`).join('') + `</div>`).join('') +
+    `<div class="label">메모<small>포즈·소품·원하는 느낌</small></div><textarea id="memo" placeholder="예: 문 열고 걸어 들어오는 컷, 흑백도">${esc(s.memo)}</textarea>` +
+    `<button class="del" id="sdel">이 샷 지우기</button>`;
+}
+function openSheet(id){ editing = id; renderSheet(); $('#sheetbg').style.display = 'block'; requestAnimationFrame(() => $('#sheet').classList.add('open')); }
+function closeSheet(){ editing = null; $('#sheet').classList.remove('open'); $('#sheetbg').style.display = 'none'; render(); }
+
+function openViewer(k){
+  const ps = I[k].photos;
+  $('#vtitle').textContent = `${k} ${I[k].name}`;
+  $('#vstrip').innerHTML = ps.map((p,i) => `<figure><img src="${p.big}" alt=""><figcaption>${esc(p.from)} ${i+1}/${ps.length}</figcaption></figure>`).join('');
+  $('#viewer').classList.add('open'); $('#vstrip').scrollLeft = 0;
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-view],[data-edit],[data-add],[data-pick],[data-tab],[data-floor],#sclose,#sdel,#vclose,#sheetbg');
+  if(!t) return;
+  if(t.matches('.zoom')){ e.stopPropagation(); openViewer(t.dataset.view); return; }
+  if(t.dataset.tab){ tab = t.dataset.tab; document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b === t)); window.scrollTo(0,0); render(); return; }
+  if(t.dataset.floor){ floor = t.dataset.floor; renderFilters(); window.scrollTo(0,0); render(); return; }
+  if(t.dataset.add){ const id = Date.now().toString(36) + Math.random().toString(36).slice(2,6); shots[id] = {spot: t.dataset.add, dress:'', hair:'', groom:'', memo:'', t: Date.now()}; write(id); render(); openSheet(id); return; }
+  if(t.dataset.edit){ openSheet(t.dataset.edit); return; }
+  if(t.dataset.pick){ shots[editing][t.dataset.pick] = t.dataset.val; write(editing); renderSheet(); return; }
+  if(t.dataset.view){ openViewer(t.dataset.view); return; }
+  if(t.id === 'sclose' || t.id === 'sheetbg'){ closeSheet(); return; }
+  if(t.id === 'sdel'){ if(confirm('이 샷을 지울까요?')){ delete shots[editing]; write(editing); closeSheet(); toast('지웠어요'); } return; }
+  if(t.id === 'vclose'){ $('#viewer').classList.remove('open'); }
+});
+document.addEventListener('input', e => {
+  if(e.target.id !== 'memo' || !editing) return;
+  const id = editing; shots[id].memo = e.target.value;
+  clearTimeout(write.t); write.t = setTimeout(() => write(id), 700);
+});
+function renderFilters(){ $('#filters').innerHTML = FLOORS.map(f => `<button class="chip${f === floor ? ' on' : ''}" data-floor="${f}">${f}</button>`).join(''); }
+renderFilters(); render(); pull();
+setInterval(() => { if(!document.hidden && !editing && !pending.size) pull(); }, 15000);
+document.addEventListener('visibilitychange', () => { if(!document.hidden && Date.now() - lastPull > 5000 && !editing) pull(); });
+</script>
+</body>
+</html>
